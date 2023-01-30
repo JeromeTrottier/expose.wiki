@@ -46,4 +46,8 @@ const styles = StyleSheet.create({
 
 Pour les débutants, il est recommandé d'utiliser [Expo](https://expo.dev), une librairie qui facilite le fait de build et de tester sur android et iOS son application.
 
-Pour faire une installation propre, si l'on sait que nous allons utiliser Firebase pour notre application, il est recommandé de faire l'installation avec le template `npx create-react-native-app -t with-dev-client`, ce qui va créer un projet prêt avec les fichiers sources natifs iOS et android. Ce qui permettra d'initialiser Firebase de manière plus propre plus tard. Ensuite il faut installer TypeScript dans le projet, pour cela, il suffit de créer un fichier tsconfig.json avec la commande suivante `touch tsconfig.json` ensuite, nous pouvons simplement exécuter la commande suivante puis installer les dependencies de typescript : `npx expo start`
+Pour faire une installation propre, si l'on sait que nous allons utiliser Firebase pour notre application, il est recommandé de faire l'installation avec cette commande :
+```
+npx create-react-native-app -t with-dev-client
+```
+ce qui va créer un projet prêt avec les fichiers sources natifs iOS et android. Ce qui permettra d'initialiser Firebase de manière plus propre plus tard. Ensuite il faut installer TypeScript dans le projet, pour cela, il suffit de créer un fichier tsconfig.json avec la commande suivante `touch tsconfig.json` ensuite, nous pouvons simplement exécuter la commande suivante puis installer les dependencies de typescript : `npx expo start`
