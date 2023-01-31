@@ -1,4 +1,4 @@
-#React Native
+# React Native
 
 ## Différences entre React et React Native
 
