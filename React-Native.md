@@ -1,5 +1,3 @@
-# React Native
-
 ## Différences entre React et React Native
 
 * React Native est une librairie faite pour créer des applications mobiles natives sur iOS, Android et peut même être exporter sur web, contrairement à React ou c'est simplement pour des applications webs.
