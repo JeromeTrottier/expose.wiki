@@ -52,3 +52,10 @@ ce qui va créer un projet prêt avec les fichiers sources natifs iOS et android
 ## React Navigation
 
 ## React Onboarding
+https://www.npmjs.com/package/react-native-onboarding-swiper
+
+## Animations en React Native
+https://www.codexpedia.com/react-native/react-native-button-press-animation/
+
+## React Navigation 
+https://reactnavigation.org
