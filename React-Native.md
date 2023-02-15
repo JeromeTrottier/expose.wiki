@@ -59,3 +59,6 @@ https://www.codexpedia.com/react-native/react-native-button-press-animation/
 
 ## React Navigation 
 https://reactnavigation.org
+
+## Linear Gradients
+https://docs.expo.dev/versions/latest/sdk/linear-gradient/#colors
