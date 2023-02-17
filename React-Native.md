@@ -127,6 +127,67 @@ De la manière suivante :
 
 React Navigation est une autre librairie tierce qui permet de créer une navigation fluide d'une application React Native
 
+Cette librairie permet donc de créer facilement des éléments comme une navigation rapide dans le bas de l'application ou une navigation à Stack très facilement.
+
+Pour un exemple de navigation rapide du bas voici: 
+
+```jsx
+const TabStack = createBottomTabNavigator<RootTabParamList>();
+
+<TabStack.Navigator>
+        <TabStack.Screen 
+          name='Home' 
+          component={HomeScreen}
+          options={({ navigation }: HomeTabScreenProps) => ({
+            tabBarShowLabel: false,
+            tabBarIcon: ({color, size}) => (
+              <Icon name='home' color={color} size={30}/>
+            ),
+          })}
+        />
+        <TabStack.Screen 
+          name='SearchStack' 
+          component={SearchStack}
+          options={({ navigation }: SearchTabScreenProps) => ({
+            tabBarShowLabel: false,
+            tabBarIcon: ({color, size}) => (
+              <Icon name='search' color={color} size={30}/>
+            ),
+          })}
+        />
+        <TabStack.Screen 
+          name='Profile' 
+          component={ProfileScreen} 
+          options={({ navigation }: ProfileTabScreenProps) => ({
+            tabBarShowLabel: false,
+            tabBarIcon: ({color, size}) => (
+              <Icon name='user-alt' type='font-awesome-5' color={color}/>
+            ),
+          })}
+          initialParams={{userID: user?.user.userID}}
+        />
+</TabStack.Navigator>
+```
+Il y a beaucoup de choses à détaillé dans ce snippet de code.
+Premièrement, pour démarrer une navigation, il faut initialiser un composant dans ce cas-ci un `bottomTabNavigator` que j'ai appelé TabStack.
+Ensuite nous pouvons créer le navigateur en déclarant un composant `<[LeNomDeVotreNavigateur].Navigator></[LeNomDeVotreNavigateur].Navigator>`
+
+C'est à l'intérieur de ce navigateur que vous allez pouvoir y insérer les options de navigations que vous voulez avoir qu'on appelle plus communément **Screens** dans le monde du développement mobile. Pour chacun de vos Screens vous allez devoir lui passer un nom ainsi que le composant qui va s'afficher lorsque vous aller naviguer à ce screen en particulier. D'autres options sont à votre disposition pour modifier l'icône qui représente cette option dans la navigation du bas ou d'autres choses.
+
+Pour contrôler manuellement comment naviguer à un Screen ou l'autre à l'intérieur de composants par exemple, un hook nous est donné par React Navigation : `useNavigation()` à l'aide de ce hook nous pourrions avoir un bouton qui navigue au screen de recherche par exemple de cette manière : 
+
+```jsx
+const nav = useNavigation();
+
+return (
+
+    <Button 
+        onPress={() => nav.navigate('Search')}  // Ici on assume que le screen de recherche se nomme `'Search'`.
+    />
+}
+
+```
+
 ## Linear Gradients
 https://docs.expo.dev/versions/latest/sdk/linear-gradient/#colors
 
