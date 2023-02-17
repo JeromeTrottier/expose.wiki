@@ -188,8 +188,37 @@ return (
 
 ```
 
-## Linear Gradients
-https://docs.expo.dev/versions/latest/sdk/linear-gradient/#colors
+## [Linear Gradients](https://docs.expo.dev/versions/latest/sdk/linear-gradient/#colors)
 
-## Renui
-https://reactnativeelements.com
+Un package d'expo nous permet de créer des Linear Gradients qui n'est pas supporté de base en React Native.
+
+Voici un exemple de comment l'utiliser: 
+
+```jsx
+<LinearGradient
+      colors={['rgba(255,255,255,0.6)', 'transparent']}
+      style={styles.gradient}
+/>
+```
+
+LinearGradient est un composant que l'on doit mettre dans JSX, ensuite nous pouvons simplement lui donner les 2 couleurs sur lesquelles nous souhaitons transitionner. 
+
+Il est aussi possible de lui un start point et un end point pour décider si où le Linear Gradient devrait commencer et finir.
+
+## [Rneui](https://reactnativeelements.com) ou React Native elements UI
+
+C'est une librairie polyvalente de React Native qui nous donne accès à des composants préfaits, des icônes, des fonctionnalités, etc.
+
+Je m'en suis servi majoritairement pour des icônes de cette manière : 
+
+```jsx
+<Icon
+    name='user'
+    type='font-awesome-5'
+    solid={true}
+/>
+```
+
+Lorsque la bibliothèque est installé, il suffit de passé le nom de l'icône que nous voulons ainsi que le nom du fournisseur de l'icône. D'autres profs sont disponible comme la taille de l'icône, sa couleur, s'il est solide ou non, etc.
+
+Vous pouvez trouver la liste des icônes disponible en suivant ce lien : https://oblador.github.io/react-native-vector-icons/
